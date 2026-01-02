@@ -1,0 +1,86 @@
+/* Card container */
+.emp-card {
+  width: 280px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Avatar image */
+.emp-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Name */
+.emp-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Info text */
+.emp-info {
+  font-size: 14px;
+  color: #555;
+  margin: 3px 0;
+}
+
+/* Status */
+.status {
+  display: inline-block;
+  margin: 8px 0;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.active {
+  background-color: #e6f7ee;
+  color: #1e9e57;
+}
+
+.status.inactive {
+  background-color: #fdeaea;
+  color: #d93025;
+}
+
+/* Skills container */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+/* Individual skill */
+.skill {
+  background-color: #f1f1f1;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* Footer line */
+.emp-card-footer {
+  height: 2px;
+  width: 100%;
+  background-color: #ddd;
+  margin-top: 12px;
+}
+.cards{
+  display: flex;
+  justify-content: center;
+}
+h1{
+  text-align: center;
+}
